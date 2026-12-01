@@ -1,0 +1,3 @@
+[submodule "loop_knowledge/vllm-rlt"]
+	path = loop_knowledge/vllm-rlt
+	url = https://github.com/InferMatrixLab/vllm-rlt.git
